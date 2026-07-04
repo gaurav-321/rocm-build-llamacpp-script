@@ -1,0 +1,7 @@
+# Ignore everything except .sh files, README.md, and examples/
+*
+!.gitignore
+!*.sh
+!README.md
+!examples/
+!examples/**/*
